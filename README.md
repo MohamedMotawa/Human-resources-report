@@ -21,11 +21,19 @@ presentation-ready ad-hoc reporting
 
 @@ **Project reding** @@ 
 
+
+<img width="1458" height="808" alt="image" src="https://github.com/user-attachments/assets/44aa35ba-54c8-4ad4-bc12-73ba293daa55" />
+
+
 ## Page 1: Overview
 - **Headline KPIs:** 1,898 active employees, 178 who have left, an average salary penetration ratio of 2.17, and a total cost of $11.61M.
 - **Active and Left by Year:** Headcount over time, with a peak of 443 around 2014 and a sharp rise again near 2020.
 - **Attrition Rate by Branch:** Fleet / Warehouse has the highest attrition (16.7%), followed by Civil Projects (9.9%) and Marine Projects (7.9%). Nitaqat has the lowest (1.4%).
 - **Median Salary by Branch:** Alumco Projects ($5.6K) and Office ($5.0K) are highest, while Civil Projects is lowest ($1.3K).
+
+
+- <img width="1466" height="814" alt="image" src="https://github.com/user-attachments/assets/3eaa9449-864e-4860-bbda-d24e16994c5b" />
+
 
 ## Page 2: Salary Page
 - **KPIs:** Total cost $11.61M, average total cost per employee 5.59K, and total salary 8M.
@@ -36,6 +44,10 @@ presentation-ready ad-hoc reporting
 - **Branch Summary Table:** Total, active, and left employees, attrition rate, total cost, total salary, and department median salary, 
 
 ## Page 3: Employees Page
+
+
+<img width="1464" height="815" alt="image" src="https://github.com/user-attachments/assets/f404fc2f-53c7-40d8-aeb8-6df514900c46" />
+
 
 - **Employee-level table:** Name, branch, salary, salary penetration ratio, total cost, department median salary, employment status (Active / Vacation / Left), age, and nationality.
 - **Salary Penetration Ratio** is each employee's salary divided by their department's median salary. It is color-coded so employees paid well below or above the median stand out.
