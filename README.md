@@ -49,5 +49,9 @@ presentation-ready ad-hoc reporting
 - **Salary Penetration Ratio** is each employee's salary divided by their department's median salary. It is color-coded so employees paid well below or above the median stand out.
 - **Search filter** to look up specific employees by name.
 
+-** ## Schema ## **
+<img width="1154" height="670" alt="image" src="https://github.com/user-attachments/assets/be7e5669-d483-4628-8564-52d39b884258" />
+
+
 ## Tools
  -SQL,Power BI, DAX
